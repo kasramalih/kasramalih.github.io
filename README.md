@@ -1,8 +1,21 @@
 # kasramalih.github.io
 
 GitHub Pages builds the homepage with Jekyll. Edit the section files listed in
-`index.html` to update its content. To preview it locally with Jekyll installed,
-run `jekyll serve` from the repository root.
+`index.html` to update its content. Run `jekyll serve` from the repository root
+to rebuild after edits, and open the address it prints.
+
+In VS Code, open this repository and choose **Open with Live Server** on the
+root `index.html`. The workspace setting serves Jekyll’s rendered `_site/`
+folder. Run `jekyll build` to refresh it after source edits, or use
+`jekyll serve` to rebuild automatically. You can also open the current offline
+preview at `_site/index.html`.
+
+## Adding a blog post
+
+Add a dated Markdown file to `_posts/` using the docking post’s front matter.
+The Blog section lists posts newest first and uses each post’s title, description,
+and cover image. Put figures under `assets/blog/<post-name>/` and use that
+path in the article. Its `permalink` sets the standalone page address.
 
 ## Updating the CV
 

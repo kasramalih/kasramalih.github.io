@@ -1,82 +1,37 @@
 ---
-layout: none
+layout: site
+title: Kasra Malihi — Machine Learning & Language Technologies
+og_title: Kasra Malihi
+description: Kasra Malihi studies uncertainty-aware reinforcement learning for language model post-training at ETH Zurich’s Learning and Adaptive Systems Group.
 ---
-<!doctype html>
-<html lang="en">
-<head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Kasra Malihi — Machine Learning &amp; Language Technologies</title>
-  <meta name="description" content="Kasra Malihi studies uncertainty-aware reinforcement learning for language model post-training at ETH Zurich’s Learning and Adaptive Systems Group.">
-  <meta name="google-site-verification" content="7FQjr27RQwXDRORqiBadvxSGKwWa3wpsVXtTGDoR7wU">
-  <link rel="canonical" href="https://kasramalih.github.io/">
-  <meta property="og:type" content="website">
-  <meta property="og:title" content="Kasra Malihi">
-  <meta property="og:url" content="https://kasramalih.github.io/">
-  <meta property="og:image" content="https://kasramalih.github.io/assets/km-preview.png">
-  <meta property="og:image:alt" content="KM monogram">
-  <meta name="twitter:card" content="summary">
-  <link rel="icon" type="image/x-icon" href="assets/favicon.ico?v=km">
-  <link rel="icon" type="image/svg+xml" sizes="any" href="assets/logo.svg">
-  <link rel="apple-touch-icon" href="assets/km-preview.png">
-  <link rel="preload" href="assets/stix-two-text.ttf" as="font" type="font/ttf" crossorigin>
-  <link rel="stylesheet" href="styles.css?v=3">
-  <script>
-    try {
-      if (localStorage.getItem('theme') === 'dark') document.documentElement.dataset.theme = 'dark';
-    } catch {}
-  </script>
-  <noscript><style>#biography[hidden] { display: block !important; } .bio-toggle, .theme-toggle, .menu-toggle { display: none; }</style></noscript>
-  <script src="script.js?v=4" defer></script>
-</head>
-<body>
-  <a class="skip-link" href="#main">Skip to content</a>
-  <header class="masthead">
-    <div class="shell header-inner">
-      <a class="monogram" href="#about" aria-label="Kasra Malihi, home">km<span>.</span></a>
-      <nav class="navigation" id="navigation-menu" aria-label="Main navigation">
-        <a href="#about">About</a>
-        <a href="#publications">Research</a>
-        <a href="#resume">Résumé</a>
-        <a href="#coursework">Coursework</a>
-        <a href="#teaching">Teaching</a>
-      </nav>
-      <button class="theme-toggle" type="button" aria-label="Switch to dark mode" title="Switch to dark mode">
-        <svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
-          <path class="theme-moon" d="M20.3 14.2A8.6 8.6 0 0 1 9.8 3.7a8.6 8.6 0 1 0 10.5 10.5Z"/>
-          <g class="theme-sun">
-            <circle cx="12" cy="12" r="4"/>
-            <path d="M12 2v2m0 16v2M2 12h2m16 0h2M5 5l1.5 1.5m11 11L19 19M5 19l1.5-1.5m11-11L19 5"/>
-          </g>
-        </svg>
-      </button>
-      <a class="cv-link" href="assets/Kasra_Malihi_CV.pdf">CV <span aria-hidden="true">↗</span></a>
-      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="navigation-menu">Menu</button>
-    </div>
-  </header>
-  <main class="shell" id="main">
-    <section id="about" aria-label="About Kasra Malihi">
-      {% include_relative about.md %}
-    </section>
-    <section class="section labs" id="labs" aria-label="Labs">
-      {% include_relative labs.md %}
-    </section>
-    <section class="section research" id="publications" aria-label="Research">
-      {% include_relative publications.md %}
-    </section>
-    <section class="section secondary-section" id="resume" aria-label="Résumé">
-      {% include_relative resume.md %}
-    </section>
-    <section class="section secondary-section" id="coursework" aria-label="Coursework">
-      {% include_relative coursework.md %}
-    </section>
-    <section class="section secondary-section" id="teaching" aria-label="Teaching">
-      {% include_relative teaching.md %}
-    </section>
-  </main>
-  <footer class="shell site-footer">
-    <span>Kasra Malihi</span>
-    <a href="#about">Back to top <span aria-hidden="true">↑</span></a>
-  </footer>
-</body>
-</html>
+{% comment %}
+<!-- Jekyll strips this block. A static server opening this source needs the built page. -->
+<script>
+  const preview = new URL('_site/index.html', location.href);
+  preview.search = location.search;
+  preview.hash = location.hash;
+  location.replace(preview.href);
+</script>
+<noscript><a href="_site/index.html">Open the rendered homepage</a></noscript>
+{% endcomment %}
+<section id="about" aria-label="About Kasra Malihi">
+  {% include_relative about.md %}
+</section>
+<section class="section labs" id="labs" aria-label="Labs">
+  {% include_relative labs.md %}
+</section>
+<section class="section research" id="publications" aria-label="Research">
+  {% include_relative publications.md %}
+</section>
+<section class="section research" id="blog" aria-labelledby="blog-heading">
+  {% include_relative blog.md %}
+</section>
+<section class="section secondary-section" id="resume" aria-label="Résumé">
+  {% include_relative resume.md %}
+</section>
+<section class="section secondary-section" id="coursework" aria-label="Coursework">
+  {% include_relative coursework.md %}
+</section>
+<section class="section secondary-section" id="teaching" aria-label="Teaching">
+  {% include_relative teaching.md %}
+</section>

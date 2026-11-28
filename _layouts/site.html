@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>{{ page.title | escape }}{% if page.layout == 'post' %} — Kasra Malihi{% endif %}</title>
+  <meta name="description" content="{{ page.description | escape }}">
+  <meta name="google-site-verification" content="7FQjr27RQwXDRORqiBadvxSGKwWa3wpsVXtTGDoR7wU">
+  <link rel="canonical" href="https://kasramalih.github.io{{ page.url | remove: 'index.html' }}">
+  <meta property="og:type" content="{% if page.layout == 'post' %}article{% else %}website{% endif %}">
+  <meta property="og:title" content="{{ page.og_title | default: page.title | escape }}">
+  <meta property="og:url" content="https://kasramalih.github.io{{ page.url | remove: 'index.html' }}">
+  <meta property="og:image" content="https://kasramalih.github.io{{ page.cover | default: '/assets/km-preview.png' }}">
+  <meta property="og:image:alt" content="{{ page.cover_alt | default: 'KM monogram' | escape }}">
+  <meta name="twitter:card" content="summary">
+  <link rel="icon" type="image/x-icon" href="/assets/favicon.ico?v=km">
+  <link rel="icon" type="image/svg+xml" sizes="any" href="/assets/logo.svg">
+  <link rel="apple-touch-icon" href="/assets/km-preview.png">
+  <link rel="preload" href="/assets/stix-two-text.ttf" as="font" type="font/ttf" crossorigin>
+  <link rel="stylesheet" href="/styles.css?v=6">
+  <script>
+    try {
+      if (localStorage.getItem('theme') === 'dark') document.documentElement.dataset.theme = 'dark';
+    } catch {}
+  </script>
+  <noscript><style>#biography[hidden] { display: block !important; } .bio-toggle, .theme-toggle, .menu-toggle { display: none; }</style></noscript>
+  <script src="/script.js?v=6" defer></script>
+</head>
+<body id="top">
+  <a class="skip-link" href="#main">Skip to content</a>
+  {% if page.layout == 'post' %}{% assign home = '/' | relative_url %}{% endif %}
+  <header class="masthead">
+    <div class="shell header-inner">
+      <a class="monogram" href="{{ home }}#about" aria-label="Kasra Malihi, home">km<span>.</span></a>
+      <nav class="navigation" id="navigation-menu" aria-label="Main navigation">
+        <a href="{{ home }}#about">About</a>
+        <a href="{{ home }}#publications">Research</a>
+        <a href="{{ home }}#blog"{% if page.layout == 'post' %} aria-current="true"{% endif %}>Blog</a>
+        <a href="{{ home }}#resume">Résumé</a>
+        <a href="{{ home }}#coursework">Coursework</a>
+        <a href="{{ home }}#teaching">Teaching</a>
+      </nav>
+      <button class="theme-toggle" type="button" aria-label="Switch to dark mode" title="Switch to dark mode">
+        <svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+          <path class="theme-moon" d="M20.3 14.2A8.6 8.6 0 0 1 9.8 3.7a8.6 8.6 0 1 0 10.5 10.5Z"/>
+          <g class="theme-sun">
+            <circle cx="12" cy="12" r="4"/>
+            <path d="M12 2v2m0 16v2M2 12h2m16 0h2M5 5l1.5 1.5m11 11L19 19M5 19l1.5-1.5m11-11L19 5"/>
+          </g>
+        </svg>
+      </button>
+      <a class="cv-link" href="/assets/Kasra_Malihi_CV.pdf">CV <span aria-hidden="true">↗</span></a>
+      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="navigation-menu">Menu</button>
+    </div>
+  </header>
+  <main class="shell" id="main">
+    {{ content }}
+  </main>
+  <footer class="shell site-footer">
+    <span>Kasra Malihi</span>
+    <a href="#top">Back to top <span aria-hidden="true">↑</span></a>
+  </footer>
+</body>
+</html>

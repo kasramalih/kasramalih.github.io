@@ -1,0 +1,25 @@
+---
+layout: site
+---
+<article class="post">
+  <nav class="post-toc" aria-label="Table of contents" hidden>
+    <p class="toc-title">Contents</p>
+    <button class="toc-toggle" type="button" aria-expanded="false" aria-controls="post-contents">Contents</button>
+    <ol class="toc-list" id="post-contents"></ol>
+  </nav>
+  <header class="post-header">
+    <a class="post-back" href="/#blog"><span aria-hidden="true">←</span> Blog</a>
+    <h1>{{ page.title | escape }}</h1>
+    <p class="post-lede">{{ page.lede | escape }}</p>
+    <p class="post-byline">{{ page.author | escape }} <span aria-hidden="true">·</span> <time datetime="{{ page.date | date: '%Y-%m-%d' }}">{{ page.date | date: '%-d %B %Y' }}</time></p>
+    {% if page.reading_time %}<p class="post-reading-time"><strong>Estimated reading time</strong><br>{{ page.reading_time | escape }}</p>{% endif %}
+  </header>
+  <div class="post-body">
+    {{ content }}
+    <p class="post-end"><a href="/#blog">Back to Blog</a></p>
+  </div>
+</article>
+{% if page.math %}
+<script src="{{ '/assets/vendor/katex/katex.min.js' | relative_url }}" defer></script>
+<script src="{{ '/assets/post-math.js' | relative_url }}" defer></script>
+{% endif %}
