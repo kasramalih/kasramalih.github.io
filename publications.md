@@ -28,7 +28,7 @@
     <img src="assets/headless-pixel-diagram.webp" alt="Side-by-side diagrams of pixel reconstruction and contrastive training for Headless PIXEL" width="2059" height="819" loading="lazy">
   </a>
   <div class="paper-copy">
-    <p class="eyebrow paper-meta"><span>2026</span><span>Preprint</span></p>
+    <p class="eyebrow paper-meta"><span>2026</span><span>Project Outside Course Scope</span></p>
     <h3><a href="https://drive.google.com/file/d/1utY01Cq0Kl6eUfCEWQ4XWtMSmbHglR7q/view?usp=share_link">Headless PIXEL language modeling</a></h3>
     <p class="authors"><strong>Kasra Malihi</strong></p>
     <ul class="paper-topics" aria-label="Research topics">
