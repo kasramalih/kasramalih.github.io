@@ -23,7 +23,7 @@
   </div>
 </article>
 
-<article class="paper">
+<!-- <article class="paper">
   <a class="paper-thumbnail" href="assets/headless-pixel-diagram.webp" aria-label="View the Headless PIXEL diagram at full size">
     <img src="assets/headless-pixel-diagram.webp" alt="Side-by-side diagrams of pixel reconstruction and contrastive training for Headless PIXEL" width="2059" height="819" loading="lazy">
   </a>
@@ -40,7 +40,7 @@
       <p> Pixel-based language models offer a robust alternative to subword tokenization by processing text directly as rendered images, effectively bypassing vocabulary bottlenecks and multilingual constraints. However, most of the existing visual language pre-training methods rely heavily on Masked Autoencoder (MAE) architectures with Mean Squared Error (MSE) objective. We argue that exact pixel reconstruction does not necessarily correlate with effective language modeling; forcing a model to perfectly redraw text discards the semantic uncertainty that is fundamental to language understanding. Furthermore, MSE exhibits severe mathematical and structural limitations in this domain. It is highly brittle to minor spatial translations, where even a one-pixel shift yields massive error penalties. Unlike standard computer vision models that mitigate such sensitivities through spatial augmentations (e.g., cropping and flipping), rendered text cannot be naturally subjected to these perturbations without destroying readability. To address these vulnerabilities, we explore a self-supervised contrastive approach for pixel-based language modeling. Building upon the Headless Language Model framework, we transition away from the MSE reconstruction paradigm in favor of optimizing the Vision Transformer encoder directly via Contrastive Weight Tying (CWT). Empirical evaluations demonstrate that our encoder-only architecture achieves 74.8% downstream accuracy, while the variant retaining the decoder yields 75.8%.</p>
     </details>
   </div>
-</article>
+</article> -->
 
 <article class="paper">
   <a class="paper-thumbnail" href="https://caroheinz.github.io/slides/Retain%20Sensi/Retain.pdf#page=15" aria-label="View the retain sensitivity diagram on slide 15">
